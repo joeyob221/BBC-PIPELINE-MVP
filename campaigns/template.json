@@ -1,0 +1,40 @@
+{
+  "campaign_title": "Client x BBC StoryWorks",
+  "subtitle": "Campaign Reporting",
+  "client_name": "Client Name",
+  "markets": "US, UK",
+  "flight_start": "2026-01-01",
+  "flight_end": "2026-01-14",
+  "report_type": "campaign",
+  "kpis": {
+    "social_impressions": 0,
+    "page_views": 0
+  },
+  "platforms": {
+    "piano_format": "csv.gz",
+    "social": [
+      "meta"
+    ],
+    "gam": false,
+    "linkedin": false,
+    "ga": false,
+    "ga_mode": "events_only"
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": false
+  },
+  "inputs": {
+    "piano_page": "inputs/Piano_Data.csv.gz",
+    "piano_video": "inputs/Piano_Video.csv.gz",
+    "meta_combined": "inputs/Meta.xlsx",
+    "linkedin": "inputs/LinkedIn.csv",
+    "gam": "inputs/GAM.csv",
+    "ga": "inputs/GA_Events.csv",
+    "ga_pageviews": "inputs/GA_Pageviews.csv",
+    "ga_video_events": "inputs/GA_Video_Events.csv"
+  },
+  "lookup": []
+}

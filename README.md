@@ -2,25 +2,31 @@
 
 Config-driven Python pipeline for aggregating BBC StoryWorks campaign exports and generating Tableau-styled PDF reports.
 
-## Run
+## Quick Start
 
 ```bash
 pip install -r requirements.txt
-./run.sh campaigns/lenovo.json
-./run.sh campaigns/mbs.json
-python3 set_current_campaign.py campaigns/mbs.json
-python3 new_cycle.py campaigns/mbs.json --advance --set-current
-python3 new_cycle.py campaigns/mbs.json --weekly --set-current
-./run.sh
-python3 list_runs.py
+cp campaigns/template.json campaigns/my_campaign.json
+# edit campaigns/my_campaign.json to match your inputs and reporting window
+./run.sh campaigns/my_campaign.json
 ```
 
-If you omit the first argument, the pipeline resolves `campaign_config.json`. That file can now either contain a full campaign config or a lightweight pointer like:
+If you omit the first argument, the pipeline resolves `campaign_config.json`. That file can contain either a full config or a lightweight pointer like:
 
 ```json
 {
-  "config_ref": "campaigns/mbs.json"
+  "config_ref": "campaigns/my_campaign.json"
 }
+```
+
+## Common Commands
+
+```bash
+python3 set_current_campaign.py campaigns/my_campaign.json
+python3 new_cycle.py campaigns/my_campaign.json --advance --set-current
+python3 new_cycle.py campaigns/my_campaign.json --weekly --set-current
+./run.sh
+python3 list_runs.py
 ```
 
 ## Scalable Output Structure
@@ -47,13 +53,13 @@ Each run folder contains:
 
 ## Management Helpers
 
-- `python3 set_current_campaign.py campaigns/lenovo.json`
+- `python3 set_current_campaign.py campaigns/my_campaign.json`
   Updates `campaign_config.json` to point at that campaign config.
-- `python3 new_cycle.py campaigns/lenovo.json --advance --set-current`
+- `python3 new_cycle.py campaigns/my_campaign.json --advance --set-current`
   Advances that campaign to the next cycle using the current cycle length, updates the config dates, and points `campaign_config.json` at it.
-- `python3 new_cycle.py campaigns/lenovo.json --weekly --set-current`
+- `python3 new_cycle.py campaigns/my_campaign.json --weekly --set-current`
   Advances that campaign to the next weekly reporting window only.
-- `python3 new_cycle.py campaigns/lenovo.json --start 2026-04-01 --end 2026-04-07 --set-current`
+- `python3 new_cycle.py campaigns/my_campaign.json --start 2026-04-01 --end 2026-04-07 --set-current`
   Sets an explicit reporting window when you do not want an automatic advance.
 - `python3 list_runs.py`
   Prints every saved run with its campaign, cycle, files, and folder path.
@@ -67,6 +73,10 @@ python3 -m unittest discover -s tests
 ## Inputs
 
 Drop raw exports into `inputs/`. Keep one config per campaign inside `campaigns/` and run the one you want for that cycle.
+
+## Template Config
+
+Use `campaigns/template.json` as the starting point for a new campaign config. Update the metadata, date range, platform flags, and input file paths before running the pipeline.
 
 ## Piano + GA campaigns
 
