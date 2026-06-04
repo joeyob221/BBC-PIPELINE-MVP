@@ -1,0 +1,35 @@
+{
+  "campaign_title": "Procomer Costa Rica 2026",
+  "subtitle": "Costa Rica's Enduring Appeal for Global Investors",
+  "client_name": "PROCOMER Costa Rica",
+  "markets": "US, France, Germany & Netherlands",
+  "flight_start": "2026-05-18",
+  "flight_end": "2026-06-03",
+  "report_type": "campaign",
+  "kpis": {
+    "social_impressions": 610000,
+    "page_views": 4472
+  },
+  "platforms": {
+    "piano_format": "csv.gz",
+    "social": [
+      "meta",
+      "linkedin"
+    ],
+    "gam": false,
+    "linkedin": true,
+    "ga": false
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": false
+  },
+  "inputs": {
+    "piano_page": "/Users/ObafeJW1/Downloads/myexport_20260603143800.csv.gz",
+    "meta_combined": "/Users/ObafeJW1/Downloads/BBC-Glo-al-News-Campaigns-18-May-2026-3-Jun-2026.xlsx",
+    "linkedin": "/Users/ObafeJW1/Downloads/account_507732373_creative_performance_report (6).csv"
+  },
+  "lookup": []
+}

@@ -1,0 +1,38 @@
+{
+  "campaign_title": "ServiceNow x BBC Technology",
+  "subtitle": "Launch Partner Sponsorship",
+  "client_name": "ServiceNow",
+  "markets": "",
+  "flight_start": "2026-02-02",
+  "flight_end": "2026-03-31",
+  "report_type": "campaign",
+  "kpis": {
+    "social_impressions": 0,
+    "page_views": 0
+  },
+  "platforms": {
+    "piano_format": "csv.gz",
+    "social": [
+      "meta"
+    ],
+    "gam": false,
+    "linkedin": false,
+    "ga": false,
+    "ga_mode": "events_only"
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": false
+  },
+  "inputs": {
+    "piano_page": "inputs/Piano_Data_ServiceNow.csv",
+    "piano_video": "inputs/Piano_Video_ServiceNow.csv",
+    "meta_combined": "inputs/Meta_ServiceNow.xlsx"
+  },
+  "filters": {
+    "piano_page_url_exact_base": "https://www.bbc.com/technology"
+  },
+  "lookup": []
+}

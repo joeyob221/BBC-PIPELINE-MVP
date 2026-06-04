@@ -1,0 +1,40 @@
+{
+  "campaign_title": "The Luxury Collection x BBC StoryWorks",
+  "subtitle": "Indigenous Wisdom & Cultivated Moments",
+  "client_name": "Marriott Luxury Collection",
+  "markets": "Indonesia, Japan",
+  "flight_start": "2026-03-31",
+  "flight_end": "2026-04-13",
+  "report_type": "bi-weekly",
+  "kpis": {
+    "social_impressions": 2000000,
+    "page_views": 49500
+  },
+  "platforms": {
+    "piano_format": "xlsx",
+    "social": [
+      "meta",
+      "linkedin"
+    ],
+    "gam": false,
+    "linkedin": true,
+    "ga": true,
+    "ga_mode": "events_only"
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": false
+  },
+  "inputs": {
+    "piano_page": "inputs/Piano_Traffic_MBS.xlsx",
+    "piano_video": "inputs/Piano_Video_MBS.xlsx",
+    "meta_combined": "inputs/Meta_MBS.xlsx",
+    "linkedin": "inputs/LinkedIn_MBS.xlsx",
+    "gam": "inputs/GAM_MBS.csv",
+    "ga": "inputs/GA_Events_MBS.csv",
+    "ga_video_events": "inputs/GA_Events_MBS.csv"
+  },
+  "lookup": []
+}

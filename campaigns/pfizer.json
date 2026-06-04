@@ -1,0 +1,37 @@
+{
+  "campaign_title": "Pfizer x BBC StoryWorks",
+  "subtitle": "Campaign Reporting",
+  "client_name": "Pfizer",
+  "markets": "Brazil, Colombia, France, Germany, Italy, Spain, Netherlands, Turkey, US",
+  "flight_start": "2026-01-14",
+  "flight_end": "2026-04-09",
+  "report_type": "campaign",
+  "kpis": {
+    "social_impressions": 5680000,
+    "page_views": 76000
+  },
+  "platforms": {
+    "piano_format": "csv.gz",
+    "social": [
+      "meta",
+      "linkedin"
+    ],
+    "gam": true,
+    "linkedin": true,
+    "ga": false,
+    "ga_mode": "events_only"
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": true
+  },
+  "inputs": {
+    "piano_page": "inputs/Piano_Data_Pfizer.csv",
+    "meta_combined": "inputs/Meta_Pfizer.xlsx",
+    "linkedin": "inputs/LinkedIn_Pfizer.xlsx",
+    "gam": "inputs/GAM_Pfizer.csv"
+  },
+  "lookup": []
+}

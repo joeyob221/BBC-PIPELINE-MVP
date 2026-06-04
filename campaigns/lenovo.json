@@ -1,0 +1,70 @@
+{
+  "campaign_title": "Lenovo x BBC Sport: Campaign Report",
+  "subtitle": "Football in 10 Years",
+  "client_name": "Lenovo",
+  "markets": "US & Canada",
+  "flight_start": "2026-03-11",
+  "flight_end": "2026-03-31",
+  "report_type": "bi-weekly",
+  "kpis": {
+    "social_impressions": 6310000,
+    "page_views": null
+  },
+  "platforms": {
+    "piano_format": "xlsx",
+    "social": [
+      "meta",
+      "youtube"
+    ],
+    "gam": true,
+    "linkedin": false,
+    "ga": false
+  },
+  "reports": {
+    "content_performance": true,
+    "social_promotion": true,
+    "audience_geography": true,
+    "bbc_traffic_drivers": true
+  },
+  "inputs": {
+    "piano_page": "inputs/Piano_Data_Lenovo.xlsx",
+    "piano_video": "inputs/Piano_Video_Lenovo.xlsx",
+    "meta_video": "inputs/Facebook_Video.xlsx",
+    "meta_traffic": "inputs/Facebook_Traffic.xlsx",
+    "youtube_us": "inputs/YouTube_US.xlsx",
+    "youtube_canada": "inputs/YouTube_Canada.xlsx",
+    "gam": "inputs/GAM_Data.csv"
+  },
+  "lookup": [
+    [
+      "c8xykl9974xo",
+      "How Wrexham are getting 'Premier League ready'",
+      "p0n654g1"
+    ],
+    [
+      "clyve32e7l3o",
+      "Inside the stadiums of the future",
+      "p0n0nmhj"
+    ],
+    [
+      "c87wg8nnwrjo",
+      "How clubs are developing football stars of the future",
+      "p0n7n8vp"
+    ],
+    [
+      "cjrqr5zjwd5o",
+      "Four pundits and a plasma",
+      "p0n7bt3r"
+    ],
+    [
+      "c20qwry5vd5o",
+      "AI means you can play the game a million times",
+      "p0n8szxb"
+    ],
+    [
+      "c4gqvdy32dvo",
+      "Exploring women's football stadiums",
+      "p0n663cq"
+    ]
+  ]
+}
